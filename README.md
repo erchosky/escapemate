@@ -1,6 +1,6 @@
 # EscapeMate
 
-Un Tinder para encontrar compañeros de Escape from Tarkov. Deslizas perfiles, haces match y os coordináis por chat o Discord. Que entrar a una raid con alguien que juega como tú ya es bastante mejor que ir buscando grupo a ciegas, chacho.
+Entrar a una raid de Escape from Tarkov buscando grupo a ciegas puede ser una aventura en sí misma. **EscapeMate** es mi idea de un Tinder para encontrar compañeros: deslizas perfiles, haces match y os coordináis por chat o Discord.
 
 También trae **Raid ahora** para montar grupo en el momento y **Ayuda con misiones** para encontrar Sherpas o compañeros para una misión concreta.
 

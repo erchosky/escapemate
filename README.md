@@ -1,10 +1,12 @@
 # EscapeMate
 
-Entrar a una raid de Escape from Tarkov buscando grupo a ciegas puede ser una aventura en sí misma. **EscapeMate** es mi idea de un Tinder para encontrar compañeros: deslizas perfiles, haces match y os coordináis por chat o Discord.
+Una aplicación para encontrar compañeros de Escape from Tarkov, conectar perfiles y coordinar partidas mediante chat o Discord.
 
-También trae **Raid ahora** para montar grupo en el momento y **Ayuda con misiones** para encontrar Sherpas o compañeros para una misión concreta.
+Incluye búsqueda de grupo para jugar en el momento y ayuda con misiones. La versión documentada es la 1.3; los cambios y las limitaciones se recogen en [CHANGELOG.md](CHANGELOG.md) y [la auditoría](docs/AUDITORIA.md).
 
-Versión actual: **1.3**. Los cambios están en [`CHANGELOG.md`](CHANGELOG.md); los fallos corregidos y lo pendiente, en [`docs/AUDITORIA.md`](docs/AUDITORIA.md). Para ver cómo está preparada para decenas de miles de usuarios simultáneos y cómo medirlo, tienes `docs/ESCALABILIDAD.md`.
+[Pruébalo en 1 minuto (sin Supabase)](#pruébalo-en-1-minuto-sin-supabase) · [Qué puedes hacer](#qué-puedes-hacer) · [Con qué está hecho](#con-qué-está-hecho) · [Instalación con Supabase real](#instalación-con-supabase-real) · [Publicarlo en Netlify](#publicarlo-en-netlify) · [Comprobar que funciona](#comprobar-que-funciona)
+
+---
 
 ## Pruébalo en 1 minuto (sin Supabase)
 

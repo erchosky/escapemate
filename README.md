@@ -1,5 +1,10 @@
 # EscapeMate
 
+Si juegas a Escape from Tarkov, encontrar gente con la que hacer una misión o simplemente echar unas raids puede ser un show. EscapeMate está pensado para encontrar compañeros con los que cuadrar partidas sin tener que buscar por mil sitios.
+
+Puedes tener tu perfil, buscar grupo para jugar en ese momento, conectar con otros jugadores y coordinarte mediante chat o Discord. También hay un modo demo para probar la app sin configurar Supabase.
+
+
 Una aplicación para encontrar compañeros de Escape from Tarkov, conectar perfiles y coordinar partidas mediante chat o Discord.
 
 Incluye búsqueda de grupo para jugar en el momento y ayuda con misiones. La versión documentada es la 1.3; los cambios y las limitaciones se recogen en [CHANGELOG.md](CHANGELOG.md) y [la auditoría](docs/AUDITORIA.md).

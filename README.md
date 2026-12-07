@@ -13,6 +13,10 @@ Incluye búsqueda de grupo para jugar en el momento y ayuda con misiones. La ver
 
 ---
 
+## Por dónde empezaría
+
+Con el modo demo, yo entraría en «Raid ahora», publicaría una partida de prueba y miraría cómo aparecen los compañeros y el chat. También puedes probar el recorrido al revés, apuntándote a un grupo ya creado. Más abajo está separado qué depende de Supabase y Discord.
+
 ## Pruébalo en 1 minuto (sin Supabase)
 
 ```bash
